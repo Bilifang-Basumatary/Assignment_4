@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form layout</title>
+    <style>
+        body{
+            align-items: center;
+            border: 2px solid black;
+            width: 500px;
+            padding: 30px;
+        }
+        /* *{
+            border: 1px solid black;
+        } */
+        h2{
+            background-color: antiquewhite;
+            text-align: center;
+            color: black;
+            border: 1px solid white;
+        }
+
+        .red{
+            background-color:antiquewhite;
+            text-align: center;
+            padding-top: 0.4rem;
+        }
+        .agree{
+            align-self: center;
+        }
+        button {
+            /* justify-content: center;
+            display: flex; */
+            display: flex;
+            margin: 0 auto;
+        }
+        .agree{
+            text-align: center;
+        }
+        .inline{
+            text-align: center;
+        }
+  
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>registration form</h1>
+    </div>
+    <div>
+        <h2>
+           personal details
+        </h2>
+    </div>
+    <div class="red">
+        <table>
+            <form>
+                <tr>
+                    <td>
+                        <label for="name">
+                            First Name
+                        </label>
+                    </td>
+                    <td><input type="text" id="name" />
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="text">
+                            Last Name
+                        </label>
+                    </td>
+                    <td><input type="text" id="name" />
+
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="email">
+                            Email
+                        </label>
+                    </td>
+                    <td><input type="email" id="mail" />
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="phone number">
+                            phone number
+                        </label>
+                    </td>
+                    <td><input type="number" id="rollno" pattern="^[0-9]{3,45}$"  />
+                    </td>
+                </tr>
+            </form>
+        </table>
+    </div>
+    <hr>
+    <div>
+        <h2>
+            Account details
+        </h2>
+    </div>
+    <div class="red">
+        <table>
+            <form>
+                <tr>
+                    <td>
+                        <label for="name">
+                            User name
+                        </label>
+                    </td>
+                    <td><input type="text" id="name" />
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="password">
+                            Last Name
+                        </label>
+                    </td>
+                    <td><input type="password" id="password" />
+
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="confirm_password">
+                            confirm password
+                        </label>
+                    </td>
+                    <td><input type="password" id="confirm_password" />
+                    </td>
+                </tr>
+            </form>
+        </table>
+    </div>
+    <hr>
+
+    <div class="red">
+        <div>
+            <h1>
+                Address details
+            </h1>
+        </div>
+        <table>
+            <form>
+                <tr>
+                    <td>
+                        <label for="name">
+                            Address line 1*
+                        </label>
+                    </td>
+                    <td><input type="text" id="name" />
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="text">
+                            Address Line 2*
+                        </label>
+                    </td>
+                    <td><input type="text" id="address" />
+
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="city">
+                            City*
+                        </label>
+                    </td>
+                    <td><input type="text" id="city" />
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="state">
+                            state
+                        </label>
+                    </td>
+                    <td>
+                        <select id="states" name="states">
+                            <option>Select state</option>
+                            <option value="AN">Andaman and Nicobar Islands</option>
+                            <option value="AP">Andhra Pradesh</option>
+                            <option value="AR">Arunachal Pradesh</option>
+                            <option value="AS">Assam</option>
+                            <option value="BR">Bihar</option>
+                            <option value="CH">Chandigarh</option>
+                            <option value="CT">Chhattisgarh</option>
+                            <option value="DN">Dadra and Nagar Haveli</option>
+                            <option value="DD">Daman and Diu</option>
+                            <option value="DL">Delhi</option>
+                            <option value="GA">Goa</option>
+                            <option value="GJ">Gujarat</option>
+                            <option value="HR">Haryana</option>
+                            <option value="HP">Himachal Pradesh</option>
+                            <option value="JK">Jammu and Kashmir</option>
+                            <option value="JH">Jharkhand</option>
+                            <option value="KA">Karnataka</option>
+                            <option value="KL">Kerala</option>
+                            <option value="LA">Ladakh</option>
+                            <option value="LD">Lakshadweep</option>
+                            <option value="MP">Madhya Pradesh</option>
+                            <option value="MH">Maharashtra</option>
+                            <option value="MN">Manipur</option>
+                            <option value="ML">Meghalaya</option>
+                            <option value="MZ">Mizoram</option>
+                            <option value="NL">Nagaland</option>
+                            <option value="OR">Odisha</option>
+                            <option value="PY">Puducherry</option>
+                            <option value="PB">Punjab</option>
+                            <option value="RJ">Rajasthan</option>
+                            <option value="SK">Sikkim</option>
+                            <option value="TN">Tamil Nadu</option>
+                            <option value="TG">Telangana</option>
+                            <option value="TR">Tripura</option>
+                            <option value="UP">Uttar Pradesh</option>
+                            <option value="UT">Uttarakhand</option>
+                            <option value="WB">West Bengal</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="Zip_code">
+                            Zip_code*
+                        </label>
+                    </td>
+                    <td><input type="number" id="Zip_code   " />
+                    </td>
+                </tr>
+            </form>
+        </table>
+    </div>
+    <hr>
+    <div>
+        <h1>
+            Preferences
+        </h1>
+    </div>
+    <div class="red">
+        <table>
+            <form >
+                <tr>
+                    <td>
+                        <label for="Gender">
+                            Gender
+                        </label>
+                    </td>
+                    <td> 
+                        <form action="">
+                            <input type="radio" name="gender" value="male" checked> Male
+                            <input type="radio" name="gender" value="female"> Female
+                            <input type="radio" name="gender" value="other"> Other
+                          </form>
+                          
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="newsletter">
+                            Subscriber newsletter
+                        </label>
+                    </td>
+                    <td> 
+                        <form action="">
+                            <input type="radio" name="subscribe" value="newsletter" checked>
+                        
+                          </form>
+                          
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="Short Bio">
+                            Short Bio
+                        </label>
+                    </td>
+                    <td> 
+                        <form action="">
+                            <textarea name="shortbio" id="" cols="35" rows="5" placeholder="Write about yourself"></textarea>
+                        
+                          </form>
+                          
+
+                    </td>
+                </tr>
+    
+            </form>
+        </table>
+    </div>
+    <div>
+    <div class="agree">
+        <lable class="agree"></lable>
+        <input type="radio"> i agree to the terms and condition
+        <br>
+        <!-- <div class="inline">
+            <button>Register</button> <button>submit</button>
+
+        </div> -->
+    </div>
+    <hr>
+    <div class="inline">
+     <input type="submit">
+     <input type="reset">
+
+    </div>
+    <div>
+        <h2>Terms and condition</h2>
+        <form action="">
+
+            <iframe src="iframe.html" scrolling="auto
+            " style="height: 200px; width:500px;" title="Iframe Example"></iframe>
+        </form>
+    </div>
+
+</body>
+
+</html>
